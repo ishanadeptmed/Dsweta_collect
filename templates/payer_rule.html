@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h3>Payer Rules</h3>
+
+<table border="1" id="table">
+    <tr>
+        <th>Keyword</th>
+        <th>Percent (%)</th>
+        <th>Action</th>
+    </tr>
+
+    {% for row in data %}
+    <tr>
+        <td contenteditable="true">{{ row.keyword }}</td>
+        <td contenteditable="true">{{ row.percent }}</td>
+        <td><button onclick="removeRow(this)">Delete</button></td>
+    </tr>
+    {% endfor %}
+</table>
+
+<br>
+<button onclick="addRow()">Add Rule</button>
+<button onclick="save()">Save</button>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="{{ url_for('static', filename='js/payer.js') }}"></script>
+{% endblock %}
