@@ -7,4 +7,14 @@
     <input type="file" name="file" required>
     <button type="submit">Upload</button>
 </form>
+
+{% if csv_uploaded and not care_uploaded %}
+<p>CSV uploaded. Now upload <code>care_rates.xlsx</code> to continue.</p>
+{% endif %}
+
+<h3>Upload Care Rates Excel</h3>
+<form method="POST" action="/upload-care" enctype="multipart/form-data">
+    <input type="file" name="care_file" accept=".xlsx" required>
+    <button type="submit">Upload care_rates.xlsx</button>
+</form>
 {% endblock %}

@@ -1,0 +1,259 @@
+﻿Resident Name,Resident Number,Room,Room Rate,# of Days,Action Code,Payer Code,Payer Name,PDPM HIPPS,Care Level,Alt. Care Level,3/1/2026,3/2/2026,3/3/2026,3/4/2026,3/5/2026,3/6/2026,3/7/2026,3/8/2026,3/9/2026,3/10/2026,3/11/2026,3/12/2026,3/13/2026,3/14/2026,3/15/2026,3/16/2026,3/17/2026,3/18/2026,3/19/2026,3/20/2026,3/21/2026,3/22/2026,3/23/2026,3/24/2026,3/25/2026,3/26/2026,3/27/2026,3/28/2026,3/29/2026,3/30/2026,3/31/2026
+Acquaviva Roma,9035, 262-1,S,31,OLC,EBN,East Boston Neighborhood Custodial PACE MA,,L2,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Aquino Aida,6944, 206-1,S,31,PC,MCD,Medicaid MA,OGGE6,G,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Bakon Paulene,9490, 255-2,S,4,AA,MCA,Medicare A,KDSF1,KDSF1,STD,,,,,,,,,,,,,,,,,,,,,,,,,,A,A,A,A,,
+Bakon Paulene,9490,-,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,D,
+Barker Clifton,9221, 103-2,S,31,PC,VA1,Veterans Administration 101-PDPM,KDSF1,KDSF1,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Barrett Sandra,9407, 313-2,3BD,18,TI,MCA,Medicare A,KCGE1,KCGE1,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,,,,,,,,,,,,,
+Barrett Sandra,9407, 313-2,3BD,3,PC,MCD,Medicaid MA Behavioral,KCGE1,G,STD,,,,,,,,,,,,,,,,,,,A,A,A,,,,,,,,,,
+Barrett Sandra,9407, 313-2,3BD,1,TO,MCD,Medicaid MA Behavioral,KCGE1,G,STD,,,,,,,,,,,,,,,,,,,,,,HP,,,,,,,,,
+Barrett Sandra,9407, 313-2,3BD,9,TI,MCD,Medicaid MA Behavioral,KCGE1,G,STD,,,,,,,,,,,,,,,,,,,,,,,A,A,A,A,A,A,A,A,A
+Becker Marjorie,7205, 204-2,3BD,31,TI,EBN,East Boston Neighborhood Custodial PACE MA,,L2,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Blassingame Debra,9359, 216-2,3BD,5,TI,MCD,Medicaid MA,KDFD1,F,STD,A,A,A,A,A,,,,,,,,,,,,,,,,,,,,,,,,,,
+Blassingame Debra,9359, 107-1,P,7,RC,MCD,Medicaid MA,KDFD1,F,STD,,,,,,A,A,A,A,A,A,A,,,,,,,,,,,,,,,,,,,
+Blassingame Debra,9359, 216-2,3BD,19,RC,MCD,Medicaid MA,KDFD1,F,STD,,,,,,,,,,,,,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Bloom Rita,9482, 06-3,3BD,19,AA,MCA,Medicare A,EEIC1,EEIC1,STD,,,,,,,,,,,,,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Buccelli Michael,9450, 106-1,S,9,AA,CI2,Cigna Commercial,,L4,STD,A,A,A,A,A,A,A,A,A,,,,,,,,,,,,,,,,,,,,,,
+Buccelli Michael,9450, 106-1,S,22,PC,MCA,Medicare A,KAFC1,KAFC1,STD,,,,,,,,,,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Burns Catherine,9485, 16-2,S,12,AA,MCA,Medicare A,GBJE1,GBJE1,STD,,,,,,,,,,,,,,,,,,,,A,A,A,A,A,A,A,A,A,A,A,A
+Caggiano Joanne,9074, 212-1,P,31,TI,PP,Private Pay,,STD,,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Caldwell Bonnie,9334, 313-3,3BD,31,TI,MCP,Medicaid MA Behavioral Pending,GANE1,N,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Calixte Strayeooll,6828, 257-1,S,31,OLC,MCD,Medicaid MA,KGFD6,F,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Campbell Earlean,9457, 12-1,S,29,PC,MCA,Medicare A,KFFD1,KFFD1,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,,
+Campbell Earlean,9457, 12-1,S,2,TO,MCD,Medicaid MA,KFFD1,F,STD,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,HP,HP
+CARNIELLO EZIO,6454, 201-1,3BD,31,OLC,UHC,United Health Care SCO Cust Medicaid,JFEE6,E,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Carpentier Geri,9454, 16-1,S,13,PC,UHC,United Health Care SCO Cust Medicaid,GGXE1,X,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,,,,,,,,,,,,,,,,,,
+Carpentier Geri,9454,-,,0,,,,GGXE1,,,,,,,,,,,,,,,,D,,,,,,,,,,,,,,,,,
+Carr Lawrence,6837, 316-1,3BD,31,PC,MCD,Medicaid MA Behavioral,KAXF6,X,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Catino Lenora,9467, 264-2,S,7,AA,MCA,Medicare A,GDXE1,GDXE1,STD,A,A,A,A,A,A,A,,,,,,,,,,,,,,,,,,,,,,,,
+Catino Lenora,9467,-,,0,,,,,,,,,,,,,,D,,,,,,,,,,,,,,,,,,,,,,,
+Chan Alan,9011, 04-3,3BD,31,OLC,UHC,United Health Care SCO Cust Medicaid,KAFF6,F,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Chance John,9415, 106-2,S,30,AA,EBN,East Boston Neighborhood Skilled PACE MA,JHGF1,LV31,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,
+Chance John,9415, 106-2,S,1,TI,EBN,East Boston Neighborhood Skilled PACE MA,JHGF1,LV31,STD,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,A
+CHAU Ming,9154, 104-1,S,31,TI,MCD,Medicaid MA,OLPE6,P,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Cheng Kwok,9364, 104-2,S,31,TI,UHC,United Health Care SCO Cust Medicaid,KDXD1,X,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Civita Paul,9110, 202-1,3BD,31,TI,MCD,Medicaid MA,NGUE6,U,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Clougherty Maureen,9322, 203-3,3BD,31,PC,MCD,Medicaid MA,JDUE6,U,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Collymore-Walrond Marlene,6981, 204-3,3BD,31,OLC,MCD,Medicaid MA,IEUF6,U,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Colon Elaine,9492, 06-1,3BD,1,AA,CCM,CCA MCD Custodial,JBXD1,X,STD,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,A
+Corey Alan,9189, 256-1,3BD,31,TI,MCD,Medicaid MA,KAGE6,G,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Crivello Thomas,9222, 104-3,S,11,PC,PP,Private Pay,,STD,,A,A,A,A,A,A,A,A,A,A,A,,,,,,,,,,,,,,,,,,,,
+Crivello Thomas,9222, 104-3,S,20,PC,MCD,Medicaid MA,KDFD6,F,STD,,,,,,,,,,,,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Cubanski Cirlene,9295, 303-1,3BD,6,TI,MCD,Medicaid MA,MHHD6,H,STD,A,A,A,A,A,A,,,,,,,,,,,,,,,,,,,,,,,,,
+Cubanski Cirlene,9295, 303-1,3BD,6,TO,MCD,Medicaid MA,MGHD6,H,STD,,,,,,,HP,HP,HP,HP,HP,HP,,,,,,,,,,,,,,,,,,,
+Cubanski Cirlene,9295,-,,0,,,,MGHD6,,,,,,,,,,,,,,,D,,,,,,,,,,,,,,,,,,
+Curtis Jeffrey,9283, 317-1,3BD,31,RA,MCA,Medicare A,KEXD1,KEXD1,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Davis James,9493, 101-1,S,1,AA,VAS,Veterans Administration-PDPM Skilled,KDGD1,KDGD1,STD,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,A
+De La Cruz Adriano,7554, 312-1,P,31,TI,MCD,Medicaid MA Behavioral,PGYF6,Y,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+De Maria Edward,9416, 201-2,3BD,24,RC,MCA,Medicare A,NLIF1,NLIF1,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,,,,,,,
+De Maria Edward,9416, 201-2,3BD,7,PC,MCD,Medicaid MA,NLIF1,I,STD,,,,,,,,,,,,,,,,,,,,,,,,,A,A,A,A,A,A,A
+Demehri Bahram,7405, 04-2,3BD,31,PC,MCD,Medicaid MA,EEEE6,E,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Denofsky Murray,7071, 257-2,S,18,TI,MCD,Medicaid MA,JEXE6,X,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,,,,,,,,,,,,,
+Denofsky Murray,7071, 257-2,S,5,TO,MCD,Medicaid MA,JEXE6,X,STD,,,,,,,,,,,,,,,,,,,HP,HP,HP,HP,HP,,,,,,,,
+Denofsky Murray,7071, 257-2,S,8,TI,MCA,Medicare A,JEPC1,JEPC1,STD,,,,,,,,,,,,,,,,,,,,,,,,A,A,A,A,A,A,A,A
+Dimasse Glenn,9445, 16-2,S,5,TO,MCD,Medicaid MA,AEHE1,H,STD,HP,HP,HP,HP,HP,,,,,,,,,,,,,,,,,,,,,,,,,,
+Dimasse Glenn,9445,-,,0,,,,AEHE1,,,,,,,,D,,,,,,,,,,,,,,,,,,,,,,,,,
+DUCHARME MATTHEW,6092, 265-1,P,31,OLC,MCD,Medicaid MA,LAYE6,Y,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Elwood William Charles,9332, 04-1,3BD,1,RC,VAS,Veterans Administration-PDPM Skilled,GDXF1,GDXF1,STD,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Elwood William Charles,9332, 04-1,3BD,30,RC,VAS,Veterans Administration-PDPM Skilled,GDXF1,GDXF1,STD,,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Emerson Gabrielle,9409, 17-1,P,31,TI,MCD,Medicaid MA,KBFC6,F,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Enciso Carmen,7297, 214-2,3BD,31,OLC,EBN,East Boston Neighborhood Custodial PACE MA,,L1,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Estrada Marta,9248, 215-2,3BD,31,RC,MCD,Medicaid MA,KDGD1,G,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Eugene Sulfie,6192, 210-1,S,2,RA,MCD,Medicaid MA,KDCD6,C,STD,,,,A,A,,,,,,,,,,,,,,,,,,,,,,,,,,
+Eugene Sulfie,6192, 210-1,S,6,PC,DIG,HOS-Dignity Hospice,KDCD6,C00,STD,,,,,,A,A,A,A,A,A,,,,,,,,,,,,,,,,,,,,
+Eugene Sulfie,6192,-,,0,,,,,,,,,,,,,,,,,,D,,,,,,,,,,,,,,,,,,,
+Evans Pearly,8030, 255-1,S,31,OLC,MCD,Medicaid MA,IFUE6,U,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Falconi Maria Luiza,9810, 262-2,S,31,OLC,EBN,East Boston Neighborhood Custodial PACE MA,,L1,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Faubert John,9464, 02-1,3BD,30,AA,MCA,Medicare A,LAYE1,LAYE1,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,
+Faubert John,9464, 02-1,3BD,1,PC,MA,Medicaid Pending MA,LAYE1,Y,STD,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,A
+Febo Constance,9372, 214-1,3BD,31,PC,MA,Medicaid Pending MA,GCGD1,G,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Fechtor Richard,9297, 258-3,S,31,TI,MCD,Medicaid MA,KIXF6,X,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Ferrante Denis,9361, 304-1,3BD,31,RC,PP,Private Pay,,STD,,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Flanagan Eugene,7068, 219-1,P,31,OLC,EBN,East Boston Neighborhood Custodial PACE MA,,L1,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Flanagan Georgia,8023, 03-2,3BD,31,PC,UHC,United Health Care SCO Cust Medicaid,KDSD6,S,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Flores Frank,9355, 220-2,3BD,31,PC,MA,Medicaid Pending MA,GAXE1,X,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Ford John,9244, 217-2,3BD,31,RA,VA1,Veterans Administration 101-PDPM,KDSE1,KDSE1,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Francois Francois,9268, 309-1,P,28,PC,MCD,Medicaid MA Behavioral,LAOF6,O,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,,,
+Francois Francois,9268, 309-1,P,1,TO,MCD,Medicaid MA Behavioral,LAOF6,O,STD,,,,,,,,,,,,,,,,,,,,,,,,,,,,,HP,,
+Francois Francois,9268, 309-1,P,2,TI,MCD,Medicaid MA Behavioral,LAOF6,O,STD,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,A,A
+Freeman James,7052, 316-2,3BD,31,OLC,MCD,Medicaid MA,KESF6,S,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Galvao Aguinaldo,9446, 02-2,3BD,31,RC,MCA,Medicare A,GAPE1,GAPE1,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Garcia Raul,9323, 08-3,3BD,31,PC,SWH,Senior Whole Health MCD Custodial,KGXE6,X,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Gesa Patrick,9430, 310-2,S,31,RC,MCA,Medicare A,KDCD1,KDCD1,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Giraldo Francisco,8060, 101-3,3BD,31,PC,MCD,Medicaid MA,KAGD6,G,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Gkilas Maria,9428, 203-1,3BD,16,AA,MCA,Medicare A,JCXF1,JCXF1,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,,,,,,,,,,,,,,,
+Gkilas Maria,9428, 203-1,3BD,15,AA,MCA,Medicare A,IEDD0,IEDD0,STD,,,,,,,,,,,,,,,,,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Glenn Bobby,9358, 310-1,S,15,RC,VA1,Veterans Administration 101-PDPM,GDGE1,GDGE1,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,,,,,,,,,,,,,,,,
+Glenn Bobby,9358, 310-1,S,16,RC,VA1,Veterans Administration 101-PDPM,KDFD1,KDFD1,STD,,,,,,,,,,,,,,,,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Goodfellow Sandra,9310, 259-1,S,31,RC,MCD,Medicaid MA,KDFE6,F,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Goyette Lonnie,9404, 315-3,3BD,31,PC,MCD,Medicaid MA Behavioral,KDFE6,F,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Grattan Greg,9186, 217-1,3BD,31,TI,MCD,Medicaid MA,GAKD6,K,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+GREEN JOANNE,8026, 314-2,3BD,31,TI,MCD,Medicaid MA Behavioral,KDSF6,S,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Green Ronald,7470, 254-1,S,31,TI,MCD,Medicaid MA,KDGD6,G,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+GREGORY MARIA,6306, 209-1,P,31,PC,UHC,United Health Care SCO Cust Medicaid,IHUD6,U,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Hall Glenroy,7252, 13-2,S,31,OLC,MCD,Medicaid MA,OJYF6,Y,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Heffelfinger Natalie,6694, 213-2,3BD,31,PC,UHC,United Health Care SCO Cust Medicaid,KBXE6,X,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Henderson James,6592, 18-1,P,31,OLC,UHC,United Health Care SCO Cust Medicaid,JAUE6,U,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Hendricks Denise,8046, 105-1,S,9,RL,MCD,Medicaid MA,KDGD6,G,STD,A,A,A,A,A,A,A,A,A,,,,,,,,,,,,,,,,,,,,,,
+Hendricks Denise,8046, 105-1,S,1,L,MCD,Medicaid MA,KDGD6,G,STD,,,,,,,,,,TP,,,,,,,,,,,,,,,,,,,,,
+Hendricks Denise,8046, 105-1,S,15,RL,MCD,Medicaid MA,KDGD6,G,STD,,,,,,,,,,,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,,,,,,
+Hendricks Denise,8046,-,,0,,,,KDGD6,,,,,,,,,,,,,,,,,,,,,,,,,,,,D,,,,,
+Hernandez Yanny,9147, 07-2,3BD,31,RC,MCD,Medicaid MA,LAYD6,Y,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Hoegen Edward,9809, 250-2,S,31,TI,MCA,Medicare A,JAED1,JAED1,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+HOEGEN SHERRILL,9073, 250-1,S,31,TI,MCD,Medicaid MA,KAGE6,G,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Hosmer Sheila,9487, 06-2,3BD,5,AA,EBN,East Boston Neighborhood Skilled PACE MA,KAXD1,LV21,STD,,,,,,,,,,,,,,,,,,,,,,,,,,,A,A,A,A,A
+Howe James,9477, 102-1,S,23,AA,MCA,Medicare A,KBFD1,KBFD1,STD,,,,,,,,,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Hunt Kathleen,9489, 109-1,P,1,AA,UHS,United Health Care SCO Skilled,KASE1,L100,STD,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,A
+Ibobokiwe Veronique,8039, 214-3,3BD,31,TI,MCD,Medicaid MA,IFUF6,U,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Isedu Gladys,7514, 208-1,P,31,PC,MCD,Medicaid MA Behavioral,IGID6,I,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Izedonmwen Elizabeth,9391, 213-3,3BD,31,PC,MCD,Medicaid MA,KESD1,S,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Jean-Charles Robert,6783, 07-1,3BD,31,OLC,MCD,Medicaid MA,KBYD6,Y,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+JIMENEZ MOISES,5186, 05-1,3BD,31,PC,DIG,HOS-Dignity Hospice,MJED6,E00,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Jimenez Victor,9424, 217-3,3BD,31,AA,MCA,Medicare A,GFXF1,GFXF1,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Judge Joycelyn,9246, 01-2,3BD,31,PC,MCD,Medicaid MA,GDSE6,S,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Julce Arnold,9418, 266-2,S,31,TI,MCA,Medicare A,LAYD1,LAYD1,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Kalinsky Alvera,9437, 06-1,3BD,26,PC,EBN,East Boston Neighborhood Custodial PACE MA,,L1,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,,,,,
+Kalinsky Alvera,9437,-,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,D,,,,
+Karpenko Rosemary,9478, 09-1,3BD,21,AA,MCA,Medicare A,KAFE1,KAFE1,STD,,,,,,,,,,,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Kinbar Larry,9479, 315-1,3BD,21,AA,MCA,Medicare A,OGGD1,OGGD1,STD,,,,,,,,,,,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Kissoon Bernard,9421, 07-3,3BD,6,RC,MCD,Medicaid MA,KBXF1,X,STD,A,A,A,A,A,A,,,,,,,,,,,,,,,,,,,,,,,,,
+Kissoon Bernard,9421, 07-3,3BD,5,TO,MCD,Medicaid MA,KBXF1,X,STD,,,,,,,HP,HP,HP,HP,HP,,,,,,,,,,,,,,,,,,,,
+Kissoon Bernard,9421, 07-3,3BD,11,TI,MCD,Medicaid MA,KBXF1,X,STD,,,,,,,,,,,,A,A,A,A,A,A,A,A,A,A,A,,,,,,,,,
+Kissoon Bernard,9421,-,,0,,,,KBXF1,,,,,,,,,,,,,,,,,,,,,,,,,D,,,,,,,,
+Kobayashi Shizuo,9420, 103-3,S,17,AA,MCA,Medicare A,KDPF1,KDPF1,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,,,,,,,,,,,,,,
+Kobayashi Shizuo,9420, 103-3,S,5,TO,MCD,Medicaid MA,KDPF1,P,STD,,,,,,,,,,,,,,,,,,HP,HP,HP,HP,HP,,,,,,,,,
+Kobayashi Shizuo,9420, 103-3,S,9,TI,MCA,Medicare A,KEGD1,KEGD1,STD,,,,,,,,,,,,,,,,,,,,,,,A,A,A,A,A,A,A,A,A
+Kong Nancy,9335, 303-2,3BD,31,TI,MCD,Medicaid MA Behavioral,HBYE6,Y,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Kravetz Andrew,9475, 101-2,S,7,AA,UHS,United Health Care SCO Skilled,GAQB1,L100,STD,,,,A,A,A,A,A,A,A,,,,,,,,,,,,,,,,,,,,,
+Kravetz Andrew,9475,-,,0,,,,,,,,,,,,,,,,,D,,,,,,,,,,,,,,,,,,,,
+Labrie Elisa,9455, 01-3,3BD,7,TI,MCA,Medicare A,KDKF1,KDKF1,STD,A,A,A,A,A,A,A,,,,,,,,,,,,,,,,,,,,,,,,
+Labrie Elisa,9455, 01-3,3BD,9,TI,MCA,Medicare A,KDKF1,KDKF1,STD,,,,,,,,A,A,A,A,A,A,A,A,A,,,,,,,,,,,,,,,
+Labrie Elisa,9455, 01-3,3BD,10,TO,PP,Private Pay,,STD,,,,,,,,,,,,,,,,,,HP,HP,HP,HP,HP,HP,HP,HP,HP,HP,,,,,
+Labrie Elisa,9455,-,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,D,,,,
+Lagerblade Joyce,9427, 06-2,3BD,6,RC,EBN,East Boston Neighborhood Skilled PACE MA,GBGD1,LV21,STD,A,A,A,A,A,A,,,,,,,,,,,,,,,,,,,,,,,,,
+Lagerblade Joyce,9427,-,,0,,,,,,,,,,,,,D,,,,,,,,,,,,,,,,,,,,,,,,
+Leary Brenda,9474, 255-2,S,8,AA,EBN,East Boston Neighborhood Skilled PACE MA,FFPE1,LV21,STD,,,A,A,A,A,A,A,A,A,,,,,,,,,,,,,,,,,,,,,
+Leary Brenda,9474, 255-2,S,14,TO,EBN,East Boston Neighborhood Custodial PACE MA,,L2,STD,,,,,,,,,,,HP,HP,HP,HP,HP,HP,HP,HP,HP,HP,HP,HP,HP,HP,,,,,,,
+Leary Brenda,9474,-,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,D,,,,,,
+Lee Maurice,9158, 254-2,S,31,TI,MCD,Medicaid MA,OGGE6,G,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Leon Jorge,9433, 256-3,3BD,31,AA,SWH,Senior Whole Health MCD Custodial,KAXE6,X,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Lespasio Roseanna,7047, 105-2,S,31,OLC,MCD,Medicaid MA,KAXF6,X,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Letteriello Mario,9371, 258-1,S,31,PC,PP,Private Pay,,STD,,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Lowe Daniel,8096, 05-2,3BD,31,OLC,MCD,Medicaid MA,OLXF6,X,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Lube-Neri Zina,9290, 261-1,S,1,TI,CCM,CCA MCD Custodial,KASD6,S,STD,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Lube-Neri Zina,9290, 261-1,S,23,TI,CCM,CCA MCD Custodial,KASD6,S,STD,,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,,,,,,,
+Lube-Neri Zina,9290, 261-1,S,7,TO,CCM,CCA MCD Custodial,KASD6,S,STD,,,,,,,,,,,,,,,,,,,,,,,,,HP,HP,HP,HP,HP,HP,HP
+Macheeseday Johnny,8075, 02-3,3BD,31,OLC,MCD,Medicaid MA,JAID6,I,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Marino Louise,9004, 252-1,S,31,TI,MCD,Medicaid MA,KBGD6,G,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Martinez Maria,9213, 215-3,3BD,31,PC,MCD,Medicaid MA,KDSE6,S,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Matthew Eugene,9483, 303-1,3BD,14,AA,MCA,Medicare A,JFUD1,JFUD1,STD,,,,,,,,,,,,,,,,,,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+McCarthy Jeannette,9316, 03-1,3BD,31,PC,PP,Private Pay,,STD,,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+McCarthy Sheila,7083, 109-2,P,26,RC,UHC,United Health Care SCO Cust Medicaid,KAFD6,F,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,,,,,
+McCarthy Sheila,7083, 105-1,S,5,RC,UHC,United Health Care SCO Cust Medicaid,KAFD6,F,STD,,,,,,,,,,,,,,,,,,,,,,,,,,,A,A,A,A,A
+McCormick Albert,9461, 101-1,S,2,TO,MCD,Medicaid MA,GDKD6,K,STD,HP,HP,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+McCormick Albert,9461, 101-1,S,1,TI,MCA,Medicare A,GAJE1,GAJE1,STD,,,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+McCormick Albert,9461, 101-1,S,1,TO,MCD,Medicaid MA,GDKD6,K,STD,,,,HP,,,,,,,,,,,,,,,,,,,,,,,,,,,
+McCormick Albert,9461, 101-1,S,11,TI,MCA,Medicare A,GAJE1,GAJE1,STD,,,,,A,A,A,A,A,A,A,A,A,A,A,,,,,,,,,,,,,,,,
+McCormick Albert,9461,-,,0,,,,GDKD1,,,,,,,,,,,,,,,,,,D,,,,,,,,,,,,,,,
+McDonald James,9279, 302-1,3BD,31,PC,MCD,Medicaid MA Behavioral,GAQD6,Q,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+MCMANUS CYNTHIA,5274, 216-1,3BD,31,OLC,MCD,Medicaid MA,KAXF6,X,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+McNeil Alyce,9462, 307-1,P,31,AA,MCA,Medicare A,OLFD1,OLFD1,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Miguel Nicholas,6970, 260-2,S,31,OLC,MCD,Medicaid MA,JDDD6,D,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Minichiello Anthony,9459, 218-1,4BR,31,RC,MCA,Medicare A,KDXE1,KDXE1,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Montes Angel,8086, 13-1,S,31,OLC,SWH,Senior Whole Health MCD Custodial,KDGE6,G,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Moriarty Stephen,7533, 316-3,3BD,31,OLC,MCD,Medicaid MA Behavioral,JGME6,M,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Morillo Jose,8005, 317-3,3BD,31,OLC,MCD,Medicaid MA Behavioral,KIGE6,G,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Nelson Willie,9066, 15-1,S,31,OLC,MCD,Medicaid MA,KAQF6,Q,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Newman Alberto,8069, 302-3,3BD,31,PC,MCD,Medicaid MA Behavioral,FBID6,I,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Ng Lye,9237, 206-2,S,31,RC,UHC,United Health Care SCO Cust Medicaid,KEGE6,G,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Ngo Duong,9432, 102-3,S,22,TI,UHS,United Health Care SCO Skilled,NKHD1,L100,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,,,,,,,,,
+Ngo Duong,9432, 102-3,S,9,PC,UHC,United Health Care SCO Cust Medicaid,NKHD1,H,STD,,,,,,,,,,,,,,,,,,,,,,,A,A,A,A,A,A,A,A,A
+Nguyen Minh,9142, 302-2,3BD,31,RC,UHC,United Health Care SCO Cust Medicaid,GFXE1,X,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+O'Brien Robert,9472, 11-1,P,31,AA,VAS,Veterans Administration-PDPM Skilled,KAXD1,KAXD1,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Oliveira Cherilyn,6860, 210-2,S,31,OLC,MCD,Medicaid MA,KAQD6,Q,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Ondrasek Paul,9419, 202-3,3BD,26,AA,MCA,Medicare A,KBSF1,KBSF1,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,,,,,
+Ondrasek Paul,9419, 202-3,3BD,5,PC,MA,Medicaid Pending MA,KBSF1,S,STD,,,,,,,,,,,,,,,,,,,,,,,,,,,A,A,A,A,A
+Painter Ann,9469, 303-3,3BD,31,AA,VAS,Veterans Administration-PDPM Skilled,KDGC1,KDGC1,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Panzini Victoria,9124, 308-1,P,31,PC,MCD,Medicaid MA Behavioral,KDYF6,Y,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Pastore Dorothy,6630, 03-3,3BD,31,OLC,MCD,Medicaid MA,JDUF6,U,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Patterson Georgia,9259, 01-1,3BD,31,AA,SWH,Senior Whole Health MCD Custodial,JAED6,E,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Peeples Dorothy,9042, 09-3,3BD,31,PC,MCD,Medicaid MA Behavioral,JDKD1,K,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+PHAM ANH THU,9130, 311-1,P,31,RC,MCD,Medicaid MA,MGUF6,U,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Pinto Robert,9412, 301-3,3BD,28,RA,VAS,Veterans Administration-PDPM Skilled,OJFC1,OJFC1,STD,,,,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Pollack Robert,9495, 07-3,3BD,2,AA,MCA,Medicare A,KAYF1,KAYF1,STD,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,A,A
+Potter Joseph,6916, 220-1,3BD,31,OLC,UHC,United Health Care SCO Cust Medicaid,KHXE6,X,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Reardon Donna,9021, 09-2,3BD,31,OLC,UHC,United Health Care SCO Cust Medicaid,JDXF6,X,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Reynolds Regina,9337, 313-1,3BD,31,PC,MCD,Medicaid MA Behavioral,FGED6,E,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Rivera Antonio,9470, 08-2,3BD,1,TO,EBN,East Boston Neighborhood Custodial PACE MA,,L2,STD,HP,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Rivera Antonio,9470,-,,0,,,,,,,,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Rivera Larosa Edith,9354, 215-1,3BD,23,PC,UHC,United Health Care SCO Cust Medicaid,KDGD6,G,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,,,,,,,,
+Rivera Larosa Edith,9354,-,,0,,,,KDGD6,,,,,,,,,,,,,,,,,,,,,,,,,,D,,,,,,,
+Romulus Jeancarlo,7469, 260-1,S,31,PC,MCD,Medicaid MA,KAKD6,K,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Roy Michael,7482, 08-1,3BD,31,TI,MCD,Medicaid MA,KAGE6,G,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Ruiz Eustolia,3119432, 305-1,S,31,PC,UHC,United Health Care SCO Cust Medicaid,KESF1,S,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Sadler Clinton,7464, 218-2,4BR,31,TI,MCA,Medicare A,KAGC1,KAGC1,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Salie John,9273, 201-3,3BD,31,PC,MCD,Medicaid MA,KAGD6,G,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Sayers Ann,9387, 216-3,3BD,31,PC,MCD,Medicaid MA,KCYF6,Y,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Senatus Paul,9398, 315-2,3BD,31,PC,MCD,Medicaid MA Behavioral,LAYE6,Y,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Shea Lorraine,9256, 259-2,S,25,PC,EBN,East Boston Neighborhood Custodial PACE MA,,L1,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,,,,,,
+Shea Lorraine,9256, 259-2,S,6,TO,EBN,East Boston Neighborhood Custodial PACE MA,,L1,STD,,,,,,,,,,,,,,,,,,,,,,,,,,HP,HP,HP,HP,HP,HP
+Silguero Lucinda,9452, 107-1,P,2,TO,EBN,East Boston Neighborhood Custodial PACE MA,,L2,STD,HP,HP,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Silguero Lucinda,9452,-,,0,,,,,,,,,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Singh Thalwanti Maharaj,9473, 12-2,S,30,AA,MCA,Medicare A,GDPE1,GDPE1,STD,,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Skerritt Joseph,9471, 304-2,3BD,31,AA,MCA,Medicare A,KAYE1,KAYE1,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+SNOWDEN LARRY,3913, 317-2,3BD,31,TI,MCD,Medicaid MA Behavioral,KESF6,S,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+SOLIMAN SAFWAT,6197, 266-1,S,31,OLC,MCD,Medicaid MA,LAYF6,Y,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Spaziani Rosemarie,9476, 06-3,3BD,1,AA,EBN,East Boston Neighborhood Skilled PACE MA,IDED1,LV21,STD,,,,,,A,,,,,,,,,,,,,,,,,,,,,,,,,
+Spaziani Rosemarie,9476, 06-2,3BD,6,RC,EBN,East Boston Neighborhood Skilled PACE MA,IDED1,LV21,STD,,,,,,,A,A,A,A,A,A,,,,,,,,,,,,,,,,,,,
+Spaziani Rosemarie,9476, 107-1,P,6,RC,EBN,East Boston Neighborhood Skilled PACE MA,IDED1,LV21,STD,,,,,,,,,,,,,A,A,A,A,A,A,,,,,,,,,,,,,
+Spaziani Rosemarie,9476,-,,0,,,,,,,,,,,,,,,,,,,,,,,,,D,,,,,,,,,,,,
+St Charles Philomene,9102, 213-1,3BD,31,OLC,MCD,Medicaid MA,OGPD6,P,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Strangie Joan,9480, 264-2,S,6,AA,EBN,East Boston Neighborhood Custodial PACE MA,,L1,STD,,,,,,,,,,,,,A,A,A,A,A,A,,,,,,,,,,,,,
+Strangie Joan,9480, 264-2,S,1,TO,EBN,East Boston Neighborhood Custodial PACE MA,,L1,STD,,,,,,,,,,,,,,,,,,,HP,,,,,,,,,,,,
+Strangie Joan,9480, 264-2,S,4,TI,EBN,East Boston Neighborhood Custodial PACE MA,,L1,STD,,,,,,,,,,,,,,,,,,,,A,A,A,A,,,,,,,,
+Strangie Joan,9480,-,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,D,,,,,,,
+Surette Kenneth,7167, 220-3,3BD,2,TO,MCD,Medicaid MA,NKDD6,D,STD,HP,HP,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Surette Kenneth,7167, 220-3,3BD,29,TI,MCD,Medicaid MA,NKDD6,D,STD,,,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Tahadil Augustus,9318, 205-1,S,3,TO,MCD,Medicaid MA,GDSF6,S,STD,HP,HP,HP,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Tahadil Augustus,9318, 205-1,S,28,TI,MCA,Medicare A,KDSF1,KDSF1,STD,,,,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+TAYLOR KEITH,5935, 218-3,4BR,31,PC,MCD,Medicaid MA,IEUF6,U,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Tepper Elizabeth,9481, 210-1,S,4,AA,MCA,Medicare A,LASE1,LASE1,STD,,,,,,,,,,,,,A,A,A,A,,,,,,,,,,,,,,,
+Tepper Elizabeth,9481, 210-1,S,1,TO,MCD,Medicaid MA,LASE1,S,STD,,,,,,,,,,,,,,,,,HP,,,,,,,,,,,,,,
+Tepper Elizabeth,9481, 210-1,S,10,TI,MCA,Medicare A,LASE1,LASE1,STD,,,,,,,,,,,,,,,,,,A,A,A,A,A,A,A,A,A,A,,,,
+Tepper Elizabeth,9481, 210-1,S,4,PC,MCD,Medicaid MA,LASE1,S,STD,,,,,,,,,,,,,,,,,,,,,,,,,,,,A,A,A,A
+Theriault Mary,9030, 264-1,S,31,TI,BE,HOS-Beacon Hospice,KEXD6,X00,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Thibodeau Scott,9184, 253-1,P,31,PC,VA1,Veterans Administration 101-PDPM,OLXF1,OLXF1,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Thomas Louis,8016, 251-1,P,31,PC,MCD,Medicaid MA,IEUF6,U,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Thornton Lawrence,9360, 256-2,S,31,PC,MA,Medicaid Pending MA,KEFE1,F,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Tomlinson Milton,9027, 15-2,S,31,OLC,TSC,Tufts Custodial SCO- Medicaid,LDSF6,S,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Tran Hoan,7195, 204-1,3BD,31,OLC,CCM,CCA MCD Custodial,KEGD6,G,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Trapp Douglas,9195, 304-3,3BD,31,TI,MCA,Medicare A,KFFD1,KFFD1,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Trusiewicz Jolanta,9403, 261-2,S,12,AA,MCA,Medicare A,KAGD1,KAGD1,STD,A,A,A,A,A,A,A,A,A,A,A,A,,,,,,,,,,,,,,,,,,,
+Trusiewicz Jolanta,9403, 261-2,S,19,PC,MA,Medicaid Pending MA,KAGD1,G,STD,,,,,,,,,,,,,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Vega Doris,9443, 109-1,P,16,RC,UHC,United Health Care SCO Cust Medicaid,KCXE1,X,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,,,,,,,,,,,,,,,
+Vega Doris,9443,-,,0,,,,KCXE1,,,,,,,,,,,,,,,,,,,D,,,,,,,,,,,,,,
+Vella Mary,6254, 314-3,3BD,31,PC,MCD,Medicaid MA,KFGD1,G,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Vitale Robert,9201, 05-3,3BD,31,PC,MCD,Medicaid MA,OJXE6,X,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Waldrep Jennifer,7530, 10-1,P,9,PC,MCD,Medicaid MA,NDID6,I,STD,A,A,A,A,A,A,A,A,A,,,,,,,,,,,,,,,,,,,,,,
+Waldrep Jennifer,7530, 10-1,P,15,TO,MCD,Medicaid MA,NDID6,I,STD,,,,,,,,,,HP,HP,HP,HP,HP,HP,HP,HP,HP,HP,HP,HP,HP,HP,HP,,,,,,,
+Waldrep Jennifer,7530, 10-1,P,7,TI,MCA,Medicare A,NDID1,NDID1,STD,,,,,,,,,,,,,,,,,,,,,,,,,A,A,A,A,A,A,A
+Webb Mary,7429, 306-1,S,15,OLC,EBN,East Boston Neighborhood Custodial PACE MA,,L1,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,,,,,,,,,,,,,,,,
+Webb Mary,7429, 306-1,S,1,TO,EBN,East Boston Neighborhood Custodial PACE MA,,L1,STD,,,,,,,,,,,,,,,,HP,,,,,,,,,,,,,,,
+Webb Mary,7429, 306-1,S,15,TI,EBN,East Boston Neighborhood Custodial PACE MA,,L1,STD,,,,,,,,,,,,,,,,,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Weipert Erika,7539, 252-2,S,31,OLC,MCD,Medicaid MA,KAXF6,X,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Welnicki Arlene,6862, 207-1,P,31,OLC,MCD,Medicaid MA,JEUF6,U,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+White James,9466, 205-2,S,28,AA,MCA,Medicare A,ICDD1,ICDD1,STD,,,,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+White Kim,6471, 211-1,P,31,PC,MCD,Medicaid MA,JADD6,D,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Whitney Russell,9441, 301-1,3BD,1,AA,MCA,Medicare A,JDXF1,JDXF1,STD,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Whitney Russell,9441, 301-1,3BD,1,TO,PP,Private Pay,,STD,,,HP,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Whitney Russell,9441, 301-1,3BD,29,TI,MCA,Medicare A,JDXF1,JDXF1,STD,,,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Whitworth Wendy,9484, 16-1,S,4,RC,UHS,United Health Care SCO Skilled,KEFC1,L100,STD,,,,,,,,,,,,,,,,,,,,,,A,A,A,A,,,,,,
+Whitworth Wendy,9484, 16-1,S,6,TO,UHC,United Health Care SCO Cust Medicaid,KEFC1,F,STD,,,,,,,,,,,,,,,,,,,,,,,,,,HP,HP,HP,HP,HP,HP
+Wickens Phillip,8085, 258-2,S,31,PC,MCD,Medicaid MA,KDSF6,S,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+WILLIAMS MICHAEL,123228, 263-1,P,31,PC,VA1,Veterans Administration 101-PDPM,JAED1,JAED1,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Winam Christopher,9270, 103-1,S,31,RL,MCD,Medicaid MA,LASC6,S,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Wood Richard,6569, 202-2,3BD,31,PC,UHC,United Health Care SCO Cust Medicaid,IHDD6,D,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Wright Valerie,9388, 314-1,3BD,31,PC,MCD,Medicaid MA Behavioral,KBGD1,G,STD,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Zerdelian Dzovig,9458, 06-3,3BD,2,PC,BE,HOS-Beacon Hospice,KANE1,N00,STD,A,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Zerdelian Dzovig,9458, 203-2,3BD,17,RC,BE,HOS-Beacon Hospice,KANE1,N00,STD,,,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,,,,,,,,,,,,
+Zerdelian Dzovig,9458,-,,0,,,,KANE1,,,,,,,,,,,,,,,,,,,,,,D,,,,,,,,,,,

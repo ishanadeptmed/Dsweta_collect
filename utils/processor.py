@@ -1,30 +1,41 @@
 import pandas as pd
 import json
 
-
 def process(csv_path, care_path, payer_path):
-    df = pd.read_csv(csv_path)
+    # Use utf-8-sig to handle potential BOM from Excel-exported CSVs
+    df = pd.read_csv(csv_path, encoding='utf-8-sig')
 
-    with open(care_path) as f:
-        care_data = json.load(f)
+    # Clean headers to remove quotes and extra spaces
+    df.columns = df.columns.str.replace('"', '').str.strip()
+
+    # loading peripheral data
+    care_df = pd.read_excel(care_path)
+    care_df.columns = care_df.columns.str.strip().str.lower()
+    
+    # Create the mapping: { 'Level 1': 150.0, ... }
+    rate_map = dict(zip(care_df['care_level'].astype(str), care_df['rate']))
 
     with open(payer_path) as f:
         payer_rules = json.load(f)
 
-    care_map = {x["care_level"]: float(x["rate"]) for x in care_data}
+    # FIX 1: Map the rate from the Excel data onto the CSV dataframe 
+    # using the "Care Level" column as the key
+    df["rate"] = df["Care Level"].astype(str).map(rate_map)
+    
+    # Fill missing rates with 0 or a default to avoid math errors
+    df["rate"] = df["rate"].fillna(0)
 
-    # Feature Engineering
-    df["BaseCost"] = df["Units"] * df["Rate"]
-
-    # Apply care rates (vectorized)
-    df["UpdatedCost"] = df["BaseCost"] * df["careLevel"].map(care_map).fillna(1)
+    # FIX 2: Use exact column names from your CSV (No underscores)
+    df["BaseCost"] = df["# of Days"] * df["rate"]
+    df["UpdatedCost"] = df["BaseCost"]
 
     # Apply payer rules
     for rule in payer_rules:
         keyword = rule["keyword"]
-        percent = float(rule["percent"])
-
-        mask = df["Payer_Name"].str.contains(keyword, case=False, na=False)
-        df.loc[mask, "UpdatedCost"] *= (1 + percent / 100)
+        percent = float(rule["percent"]) # Ensure float for math
+        
+        # FIX 3: Use "Payer Name" (exact match to your CSV header)
+        mask = df["Payer Name"].str.contains(keyword, case=False, na=False)
+        df.loc[mask, "UpdatedCost"] *= (percent / 100)
 
     return df
