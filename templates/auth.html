@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h3>Step 1: Login or Signup</h3>
+<p>Authentication is handled by Supabase Auth.</p>
+
+{% if error %}
+<p style="color: red;">{{ error }}</p>
+{% endif %}
+
+<form method="POST" action="/auth">
+    <label>Email</label><br>
+    <input type="email" name="email" required><br><br>
+
+    <label>Password</label><br>
+    <input type="password" name="password" required><br><br>
+
+    <button type="submit" name="action" value="login">Login</button>
+    <button type="submit" name="action" value="signup">Signup</button>
+</form>
+{% endblock %}

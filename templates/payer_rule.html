@@ -1,7 +1,8 @@
 {% extends "base.html" %}
 
 {% block content %}
-<h3>Payer Rules</h3>
+<h3>Step 4: Payer Rules</h3>
+<p>Add and save payer rules before moving to CSV upload.</p>
 
 <table border="1" id="table">
     <tr>
@@ -21,7 +22,7 @@
 
 <br>
 <button onclick="addRow()">Add Rule</button>
-<button onclick="save()">Save</button>
+<button onclick="save()">Save and Continue</button>
 
 <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
 <script src="{{ url_for('static', filename='js/payer.js') }}"></script>

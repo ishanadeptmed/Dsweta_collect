@@ -28,5 +28,12 @@ function save() {
         method: "POST",
         headers: {"Content-Type": "application/json"},
         body: JSON.stringify(data)
-    }).then(() => alert("Saved"));
+    })
+    .then((res) => res.json())
+    .then((res) => {
+        alert("Saved");
+        if (res.next) {
+            window.location.href = res.next;
+        }
+    });
 }

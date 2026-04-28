@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h3>Step 3: Current Rates</h3>
+<p>Upload current rates Excel and save before moving to payer rules.</p>
+
+<form method="POST" action="/current-rates" enctype="multipart/form-data">
+    <input type="file" name="care_file" accept=".xlsx" required>
+    <button type="submit">Upload care_rates.xlsx</button>
+</form>
+
+<br>
+
+<table border="1" id="table">
+    <tr>
+        <th>Care Level</th>
+        <th>Rate</th>
+    </tr>
+
+    {% for row in data %}
+    <tr>
+        <td>{{ row.care_level }}</td>
+        <td contenteditable="true">{{ row.rate }}</td>
+    </tr>
+    {% endfor %}
+</table>
+
+<br>
+<button onclick="save()">Save and Continue</button>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="{{ url_for('static', filename='js/care.js') }}"></script>
+{% endblock %}

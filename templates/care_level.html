@@ -2,6 +2,14 @@
 
 {% block content %}
 <h3>Care Level Rates</h3>
+<p>Step 3: Upload current rates and edit if needed.</p>
+
+<form method="POST" action="/current-rates" enctype="multipart/form-data">
+    <input type="file" name="care_file" accept=".xlsx" required>
+    <button type="submit">Upload care_rates.xlsx</button>
+</form>
+
+<br>
 
 <table border="1" id="table">
     <tr>
@@ -18,7 +26,7 @@
 </table>
 
 <br>
-<button onclick="save()">Save</button>
+<button onclick="save()">Save and Continue</button>
 
 <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
 <script src="{{ url_for('static', filename='js/care.js') }}"></script>

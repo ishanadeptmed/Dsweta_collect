@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h3>Step 2: Select Organization</h3>
+<p>Your data is isolated per organization.</p>
+<p>Logged in as: <code>{{ user_email }}</code>{% if is_admin %} (admin){% endif %}</p>
+
+{% if error %}
+<p style="color: red;">{{ error }}</p>
+{% endif %}
+
+<form method="POST" action="/organizations">
+    <select name="organization" required>
+        <option value="">-- Select Organization --</option>
+        {% for org in organizations %}
+        <option value="{{ org }}" {% if selected_org == org %}selected{% endif %}>{{ org }}</option>
+        {% endfor %}
+    </select>
+    <button type="submit">Continue</button>
+</form>
+
+{% if is_admin %}
+<hr>
+<h4>Manage Organizations</h4>
+
+<form method="POST" action="/organizations/add">
+    <input type="text" name="new_org" placeholder="New organization name" required>
+    <button type="submit">Add Organization</button>
+</form>
+
+<br>
+
+<form method="POST" action="/organizations/remove">
+    <select name="remove_org" required>
+        <option value="">-- Select Organization to Remove --</option>
+        {% for org in organizations %}
+        <option value="{{ org }}">{{ org }}</option>
+        {% endfor %}
+    </select>
+    <button type="submit">Remove Organization</button>
+</form>
+{% endif %}
+{% endblock %}
