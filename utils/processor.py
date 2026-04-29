@@ -1,5 +1,6 @@
 import pandas as pd
 import json
+import io
 
 def process(csv_path, care_path, payer_path):
     # Use utf-8-sig to handle potential BOM from Excel-exported CSVs
@@ -34,6 +35,44 @@ def process(csv_path, care_path, payer_path):
         keyword = rule["keyword"]
         percent = float(rule["percent"]) # Ensure float for math
         
+        # FIX 3: Use "Payer Name" (exact match to your CSV header)
+        mask = df["Payer Name"].str.contains(keyword, case=False, na=False)
+        df.loc[mask, "UpdatedCost"] *= (percent / 100)
+
+    return df
+
+
+def process_from_bytes(csv_bytes, care_bytes, payer_bytes):
+    # Use utf-8-sig to handle potential BOM from Excel-exported CSVs
+    df = pd.read_csv(io.BytesIO(csv_bytes), encoding="utf-8-sig")
+
+    # Clean headers to remove quotes and extra spaces
+    df.columns = df.columns.str.replace('"', "").str.strip()
+
+    # loading peripheral data
+    care_df = pd.read_excel(io.BytesIO(care_bytes))
+    care_df.columns = care_df.columns.str.strip().str.lower()
+
+    # Create the mapping: { 'Level 1': 150.0, ... }
+    rate_map = dict(zip(care_df["care_level"].astype(str), care_df["rate"]))
+    payer_rules = json.loads(payer_bytes.decode("utf-8"))
+
+    # FIX 1: Map the rate from the Excel data onto the CSV dataframe
+    # using the "Care Level" column as the key
+    df["rate"] = df["Care Level"].astype(str).map(rate_map)
+
+    # Fill missing rates with 0 or a default to avoid math errors
+    df["rate"] = df["rate"].fillna(0)
+
+    # FIX 2: Use exact column names from your CSV (No underscores)
+    df["BaseCost"] = df["# of Days"] * df["rate"]
+    df["UpdatedCost"] = df["BaseCost"]
+
+    # Apply payer rules
+    for rule in payer_rules:
+        keyword = rule["keyword"]
+        percent = float(rule["percent"])  # Ensure float for math
+
         # FIX 3: Use "Payer Name" (exact match to your CSV header)
         mask = df["Payer Name"].str.contains(keyword, case=False, na=False)
         df.loc[mask, "UpdatedCost"] *= (percent / 100)

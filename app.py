@@ -5,7 +5,7 @@ import os
 import io
 from datetime import datetime, timezone
 from werkzeug.utils import secure_filename
-from utils.processor import process
+from utils.processor import process_from_bytes
 from supabase import create_client, Client
 from dotenv import load_dotenv
 
@@ -13,16 +13,6 @@ load_dotenv()
 
 app = Flask(__name__)
 app.secret_key = os.getenv("FLASK_SECRET_KEY", "change-me-in-production")
-
-DATA_DIR = "data"
-OUTPUT_DIR = "outputs"
-
-os.makedirs(DATA_DIR, exist_ok=True)
-os.makedirs(OUTPUT_DIR, exist_ok=True)
-
-CSV_PATH = os.path.join(DATA_DIR, "current.csv")
-CARE_PATH = os.path.join(DATA_DIR, "care_rates.xlsx")
-PAYER_PATH = os.path.join(DATA_DIR, "payer_rules.json")
 
 SUPABASE_URL = os.getenv("SUPABASE_URL")
 SUPABASE_ANON_KEY = os.getenv("SUPABASE_ANON_KEY") or os.getenv("SUPABASE_KEY")
@@ -128,28 +118,14 @@ def _save_organizations(orgs: list[str]) -> None:
 
 
 def _step_state() -> dict:
-    return {
-        "care_uploaded": os.path.exists(CARE_PATH),
-        "payer_uploaded": os.path.exists(PAYER_PATH),
-        "csv_uploaded": os.path.exists(CSV_PATH),
-    }
-
-
-def _sync_to_local_from_supabase() -> None:
     prefix = _org_prefix()
     if not prefix:
-        return
-    remote_map = {
-        f"{prefix}/latest/current.csv": (CSV_PATH, "wb"),
-        f"{prefix}/latest/care_rates.xlsx": (CARE_PATH, "wb"),
-        f"{prefix}/latest/payer_rules.json": (PAYER_PATH, "wb"),
+        return {"care_uploaded": False, "payer_uploaded": False, "csv_uploaded": False}
+    return {
+        "care_uploaded": _download_from_supabase(f"{prefix}/latest/care_rates.xlsx") is not None,
+        "payer_uploaded": _download_from_supabase(f"{prefix}/latest/payer_rules.json") is not None,
+        "csv_uploaded": _download_from_supabase(f"{prefix}/latest/current.csv") is not None,
     }
-    for remote_path, (local_path, mode) in remote_map.items():
-        blob = _download_from_supabase(remote_path)
-        if blob is None:
-            continue
-        with open(local_path, mode) as f:
-            f.write(blob)
 
 
 @app.route("/")
@@ -158,7 +134,6 @@ def home():
         return redirect("/auth")
     if not _current_org():
         return redirect("/organizations")
-    _sync_to_local_from_supabase()
     step_state = _step_state()
     if not step_state["care_uploaded"]:
         return redirect("/current-rates")
@@ -226,7 +201,6 @@ def organizations():
                 error="Please select a valid organization.",
             )
         session["org"] = selected_org
-        _sync_to_local_from_supabase()
         return redirect("/")
     return render_template(
         "organizations.html",
@@ -280,14 +254,15 @@ def current_rates():
     org_redirect = _require_org()
     if org_redirect:
         return org_redirect
-    _sync_to_local_from_supabase()
+    prefix = _org_prefix()
     if request.method == "POST":
         care_file = request.files.get("care_file")
         if not care_file:
             return "No care_rates.xlsx uploaded", 400
 
         try:
-            care_df = pd.read_excel(care_file)
+            care_bytes = care_file.read()
+            care_df = pd.read_excel(io.BytesIO(care_bytes))
         except Exception:
             return "Invalid Excel file", 400
 
@@ -302,18 +277,19 @@ def current_rates():
             return "All rates must be numeric", 400
 
         care_df = care_df[["care_level", "rate"]]
-        care_df.to_excel(CARE_PATH, index=False)
-        with open(CARE_PATH, "rb") as f:
-            _upload_to_supabase(
-                f"{_org_prefix()}/latest/care_rates.xlsx",
-                f.read(),
-                "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
-            )
+        excel_buffer = io.BytesIO()
+        care_df.to_excel(excel_buffer, index=False)
+        _upload_to_supabase(
+            f"{prefix}/latest/care_rates.xlsx",
+            excel_buffer.getvalue(),
+            "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        )
         return redirect("/payer-rule")
 
-    if not os.path.exists(CARE_PATH):
+    existing_care = _download_from_supabase(f"{prefix}/latest/care_rates.xlsx")
+    if existing_care is None:
         return render_template("current_rates.html", data=[])
-    care_df = pd.read_excel(CARE_PATH)
+    care_df = pd.read_excel(io.BytesIO(existing_care))
     data = care_df.to_dict(orient="records")
     return render_template("current_rates.html", data=data)
 
@@ -333,13 +309,13 @@ def save_care():
         care_df = pd.DataFrame(data)
         care_df["rate"] = care_df["rate"].astype(float)
         care_df["care_level"] = care_df["care_level"].astype(str)
-        care_df.to_excel(CARE_PATH, index=False)
-        with open(CARE_PATH, "rb") as f:
-            _upload_to_supabase(
-                f"{_org_prefix()}/latest/care_rates.xlsx",
-                f.read(),
-                "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
-            )
+        excel_buffer = io.BytesIO()
+        care_df.to_excel(excel_buffer, index=False)
+        _upload_to_supabase(
+            f"{_org_prefix()}/latest/care_rates.xlsx",
+            excel_buffer.getvalue(),
+            "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        )
         return jsonify({"status": "ok", "next": "/payer-rule"})
     except Exception as e:
         return str(e), 400
@@ -350,14 +326,14 @@ def payer_rule():
     org_redirect = _require_org()
     if org_redirect:
         return org_redirect
-    _sync_to_local_from_supabase()
-    if not os.path.exists(CARE_PATH):
+    prefix = _org_prefix()
+    if _download_from_supabase(f"{prefix}/latest/care_rates.xlsx") is None:
         return redirect("/current-rates")
-    if not os.path.exists(PAYER_PATH):
+    payer_blob = _download_from_supabase(f"{prefix}/latest/payer_rules.json")
+    if payer_blob is None:
         data = []
     else:
-        with open(PAYER_PATH) as f:
-            data = json.load(f)
+        data = json.loads(payer_blob.decode("utf-8"))
     return render_template("payer_rule.html", data=data)
 
 
@@ -367,8 +343,6 @@ def save_payer():
     if org_redirect:
         return org_redirect
     data = request.json
-    with open(PAYER_PATH, "w") as f:
-        json.dump(data, f)
     _upload_to_supabase(
         f"{_org_prefix()}/latest/payer_rules.json",
         json.dumps(data).encode("utf-8"),
@@ -382,10 +356,10 @@ def upload_csv():
     org_redirect = _require_org()
     if org_redirect:
         return org_redirect
-    _sync_to_local_from_supabase()
-    if not os.path.exists(CARE_PATH):
+    prefix = _org_prefix()
+    if _download_from_supabase(f"{prefix}/latest/care_rates.xlsx") is None:
         return redirect("/current-rates")
-    if not os.path.exists(PAYER_PATH):
+    if _download_from_supabase(f"{prefix}/latest/payer_rules.json") is None:
         return redirect("/payer-rule")
     if request.method == "POST":
         file = request.files.get("file")
@@ -394,8 +368,6 @@ def upload_csv():
 
         filename = secure_filename(file.filename)
         csv_bytes = file.read()
-        with open(CSV_PATH, "wb") as f:
-            f.write(csv_bytes)
 
         df = pd.read_csv(io.BytesIO(csv_bytes), encoding="utf-8-sig")
         df.columns = df.columns.str.replace('"', "").str.strip()
@@ -418,11 +390,10 @@ def upload_csv():
 
         if supabase_storage:
             timestamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
-            prefix = _org_prefix()
             _upload_to_supabase(f"{prefix}/raw/{timestamp}_{filename}", csv_bytes, "text/csv")
             _upload_to_supabase(f"{prefix}/latest/current.csv", csv_bytes, "text/csv")
         return redirect("/calculate")
-    csv_uploaded = os.path.exists(CSV_PATH)
+    csv_uploaded = _download_from_supabase(f"{prefix}/latest/current.csv") is not None
     return render_template("upload.html", csv_uploaded=csv_uploaded)
 
 
@@ -431,37 +402,41 @@ def calculate():
     org_redirect = _require_org()
     if org_redirect:
         return org_redirect
-    _sync_to_local_from_supabase()
-
-    if not os.path.exists(CARE_PATH):
+    prefix = _org_prefix()
+    care_blob = _download_from_supabase(f"{prefix}/latest/care_rates.xlsx")
+    if care_blob is None:
         return redirect("/current-rates")
-    if not os.path.exists(PAYER_PATH):
+    payer_blob = _download_from_supabase(f"{prefix}/latest/payer_rules.json")
+    if payer_blob is None:
         return redirect("/payer-rule")
-    if not os.path.exists(CSV_PATH):
+    csv_blob = _download_from_supabase(f"{prefix}/latest/current.csv")
+    if csv_blob is None:
         return redirect("/upload-csv")
 
-    if not all(os.path.exists(p) for p in [CSV_PATH, CARE_PATH, PAYER_PATH]):
-        return "Missing required data files to process", 400
-        
     try:
-        df = process(CSV_PATH, CARE_PATH, PAYER_PATH)
-        output_path = os.path.join(OUTPUT_DIR, "result.xlsx")
-        df.to_excel(output_path, index=False)
-        with open(output_path, "rb") as f:
-            output_bytes = f.read()
+        df = process_from_bytes(csv_blob, care_blob, payer_blob)
+        output_buffer = io.BytesIO()
+        df.to_excel(output_buffer, index=False)
+        output_bytes = output_buffer.getvalue()
         _upload_to_supabase(
-            f"{_org_prefix()}/processed/latest/result.xlsx",
+            f"{prefix}/processed/latest/result.xlsx",
             output_bytes,
             "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
         )
         if supabase_storage:
             timestamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
             _upload_to_supabase(
-                f"{_org_prefix()}/processed/history/{timestamp}_result.xlsx",
+                f"{prefix}/processed/history/{timestamp}_result.xlsx",
                 output_bytes,
                 "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
             )
-        return send_file(output_path, as_attachment=True)
+        output_buffer.seek(0)
+        return send_file(
+            output_buffer,
+            as_attachment=True,
+            download_name="result.xlsx",
+            mimetype="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        )
     except Exception as e:
         return f"Error during processing: {str(e)}", 500
 
