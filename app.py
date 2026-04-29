@@ -25,7 +25,7 @@ CARE_PATH = os.path.join(DATA_DIR, "care_rates.xlsx")
 PAYER_PATH = os.path.join(DATA_DIR, "payer_rules.json")
 
 SUPABASE_URL = os.getenv("SUPABASE_URL")
-SUPABASE_ANON_KEY = os.getenv("SUPABASE_ANON_KEY")
+SUPABASE_ANON_KEY = os.getenv("SUPABASE_ANON_KEY") or os.getenv("SUPABASE_KEY")
 SUPABASE_SERVICE_ROLE_KEY = os.getenv("SUPABASE_SERVICE_ROLE_KEY")
 SUPABASE_BUCKET = os.getenv("SUPABASE_BUCKET", "cost-calculator-data")
 DEFAULT_ORGANIZATIONS = [org.strip() for org in os.getenv("ORGANIZATIONS", "Org A,Org B,Org C").split(",") if org.strip()]

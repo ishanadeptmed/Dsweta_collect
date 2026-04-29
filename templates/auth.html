@@ -2,20 +2,27 @@
 
 {% block content %}
 <h3>Step 1: Login or Signup</h3>
-<p>Authentication is handled by Supabase Auth.</p>
 
 {% if error %}
 <p style="color: red;">{{ error }}</p>
 {% endif %}
 
 <form method="POST" action="/auth">
-    <label>Email</label><br>
-    <input type="email" name="email" required><br><br>
+    <input type="hidden" name="action" id="action" value="login">
 
-    <label>Password</label><br>
-    <input type="password" name="password" required><br><br>
+    <label for="email">Email</label><br>
+    <input type="email" id="email" name="email" required><br><br>
 
-    <button type="submit" name="action" value="login">Login</button>
-    <button type="submit" name="action" value="signup">Signup</button>
+    <label for="password">Password</label><br>
+    <input type="password" id="password" name="password" required><br><br>
+
+    <button type="submit" onclick="setAction('login')">Login</button>
+    <button type="submit" onclick="setAction('signup')">Signup</button>
 </form>
+
+<script>
+    function setAction(type) {
+        document.getElementById("action").value = type;
+    }
+</script>
 {% endblock %}
