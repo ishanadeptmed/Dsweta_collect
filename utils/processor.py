@@ -23,6 +23,11 @@ def process(csv_path, care_path, payer_path):
     'Care Level': 'care_level',
     'Num_of_Days': 'num_of_days'})
 
+    # Excluding payers other than payer_to_have
+    payer_to_have = 'medicaid|hospice'
+
+    df = df[df'payer_name'].str.contains(names_to_find, cse=False, na=False)
+    
 
     # loading peripheral data
     care_df = pd.read_excel(care_path)
