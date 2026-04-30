@@ -3,9 +3,10 @@ import pandas as pd
 import json
 import os
 import io
+import tempfile
 from datetime import datetime, timezone
 from werkzeug.utils import secure_filename
-from utils.processor import process_from_bytes
+from utils.processor import process
 from supabase import create_client, Client
 from dotenv import load_dotenv
 
@@ -414,7 +415,16 @@ def calculate():
         return redirect("/upload-csv")
 
     try:
-        df = process_from_bytes(csv_blob, care_blob, payer_blob)
+        with tempfile.NamedTemporaryFile(suffix=".csv") as csv_temp, tempfile.NamedTemporaryFile(
+            suffix=".xlsx"
+        ) as care_temp, tempfile.NamedTemporaryFile(suffix=".json") as payer_temp:
+            csv_temp.write(csv_blob)
+            csv_temp.flush()
+            care_temp.write(care_blob)
+            care_temp.flush()
+            payer_temp.write(payer_blob)
+            payer_temp.flush()
+            df = process(csv_temp.name, care_temp.name, payer_temp.name)
         output_buffer = io.BytesIO()
         df.to_excel(output_buffer, index=False)
         output_bytes = output_buffer.getvalue()
