@@ -10,8 +10,8 @@ def process(csv_path, care_path, payer_path):
     # df.columns = df.columns.str.replace('"', '').str.strip()
 
     # Calculating only 'A' days
-    cols_to_sum = df.iloc[:, 11:].filter(like='A').columns
-    df['Num_of_Days'] = df[cols_to_sum].sum(axis=1).astype(int)
+    cols_to_sum = df.iloc[:, 10:]
+    df['Num_of_Days'] = (cols_to_sum == 'A').sum(axis=1)
 
     # Filter all columns and keeping what is required
     df = df.filter(items=['Resident Name', 'Resident Number', 'Payer Name', 'Care Level', 'Num_of_Days'])
