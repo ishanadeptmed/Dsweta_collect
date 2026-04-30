@@ -52,7 +52,7 @@ def process(csv_path, care_path, payer_path):
         
         # FIX 3: Use "Payer Name" (exact match to your CSV header)
         mask = df["payer_name"].str.contains(keyword, case=False, na=False)
-        df.loc[mask, "UpdatedCost"] *= (percent / 100)
+        df.loc[mask, "updated_cost"] *= (percent / 100)
 
     return df
 
@@ -80,8 +80,8 @@ def process_from_bytes(csv_bytes, care_bytes, payer_bytes):
     df["rate"] = df["rate"].fillna(0)
 
     # FIX 2: Use exact column names from your CSV (No underscores)
-    df["BaseCost"] = df["num_of_days"] * df["rate"]
-    df["UpdatedCost"] = df["BaseCost"]
+    df["base_cost"] = df["num_of_days"] * df["rate"]
+    df["updated_cost"] = df["base_cost"]
 
     # Apply payer rules
     for rule in payer_rules:
@@ -90,6 +90,6 @@ def process_from_bytes(csv_bytes, care_bytes, payer_bytes):
 
         # FIX 3: Use "Payer Name" (exact match to your CSV header)
         mask = df["payer_name"].str.contains(keyword, case=False, na=False)
-        df.loc[mask, "UpdatedCost"] *= (percent / 100)
+        df.loc[mask, "updated_cost"] *= (percent / 100)
 
     return df
