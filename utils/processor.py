@@ -113,5 +113,4 @@ def process_from_bytes(csv_bytes, care_bytes, payer_bytes):
     'base_cost': 'sum',
     'updated_cost': 'sum'
     })
-
-return df
+    return df
