@@ -16,14 +16,14 @@ def process(csv_path, care_path, payer_path):
     df['Num_of_Days'] = (cols_to_sum == 'A').sum(axis=1).astype(int)
 
     # Filter columns and keep what is required
-    df = df.filter(items=['Resident Name', 'Resident Number', 'Payer Name', 'Care Level', 'Num_of_Days'])
+    df = df.filter(items=['Resident Name', 'Resident Number', 'Payer Name', 'PDPM HIPPS', 'Num_of_Days'])
 
     # Rename all columns to snake_case
     df = df.rename(columns={
         'Resident Name': 'resident_name',
         'Resident Number': 'resident_number',
         'Payer Name': 'payer_name',
-        'Care Level': 'care_level',
+        'PDPM HIPPS': 'care_level',
         'Num_of_Days': 'num_of_days'
     })
 
@@ -31,6 +31,9 @@ def process(csv_path, care_path, payer_path):
     payer_to_have = 'medicaid|hospice'
     # Fixed syntax: added missing brackets and used correct variable name
     df = df[df['payer_name'].str.contains(payer_to_have, case=False, na=False)].copy()
+
+    #Feature Engineering PDPM HIPPS:
+    df['care_level'] = df['care_level'].str[2]
 
     # loading peripheral data
     care_df = pd.read_excel(care_path)
@@ -102,4 +105,7 @@ def process_from_bytes(csv_bytes, care_bytes, payer_bytes):
         mask = df["payer_name"].str.contains(keyword, case=False, na=False)
         df.loc[mask, "updated_cost"] *= (percent / 100)
 
+    #Feature Engineering Sum of Updated Cost for unique resident_name AND payer_name:
+    df['sum_of_updated_cost'] = df.groupby(['resident_name', 'payer_name'])['updated_cost'].transform('sum')
+    
     return df
