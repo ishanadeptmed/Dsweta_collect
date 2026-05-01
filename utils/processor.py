@@ -86,6 +86,8 @@ def process_from_bytes(csv_bytes, care_bytes, payer_bytes):
     payer_to_have = 'medicaid|hospice'
     df = df[df['payer_name'].str.contains(payer_to_have, case=False, na=False)].copy()
 
+    df['care_level'] = df['care_level'].str[2]
+
     # loading peripheral data
     care_df = pd.read_excel(io.BytesIO(care_bytes))
     care_df.columns = care_df.columns.str.strip().str.lower()
@@ -106,6 +108,10 @@ def process_from_bytes(csv_bytes, care_bytes, payer_bytes):
         df.loc[mask, "updated_cost"] *= (percent / 100)
 
     #Feature Engineering Sum of Updated Cost for unique resident_name AND payer_name:
-    df['sum_of_updated_cost'] = df.groupby(['resident_name', 'payer_name'])['updated_cost'].transform('sum')
-    
-    return df
+    df = df.groupby(['resident_name', 'payer_name', 'resident_number', 'care_level'], as_index=False).agg({
+    'num_of_days': 'sum',
+    'base_cost': 'sum',
+    'updated_cost': 'sum'
+    })
+
+return df
