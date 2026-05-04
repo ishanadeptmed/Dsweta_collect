@@ -1,6 +1,7 @@
 from flask import Flask, render_template, request, redirect, jsonify, send_file, session
 import pandas as pd
 import json
+import logging
 import os
 import io
 import tempfile
@@ -19,6 +20,10 @@ SUPABASE_URL = os.getenv("SUPABASE_URL")
 SUPABASE_ANON_KEY = os.getenv("SUPABASE_ANON_KEY") or os.getenv("SUPABASE_KEY")
 SUPABASE_SERVICE_ROLE_KEY = os.getenv("SUPABASE_SERVICE_ROLE_KEY")
 SUPABASE_BUCKET = os.getenv("SUPABASE_BUCKET", "cost-calculator-data")
+# Postgres RPC name (create with scripts/supabase_resident_payer_totals.sql). Empty = skip.
+SUPABASE_RESIDENT_TOTALS_RPC = os.getenv("SUPABASE_RESIDENT_TOTALS_RPC", "resident_payer_totals")
+
+logger = logging.getLogger(__name__)
 DEFAULT_ORGANIZATIONS = [org.strip() for org in os.getenv("ORGANIZATIONS", "Org A,Org B,Org C").split(",") if org.strip()]
 ADMIN_EMAILS = {email.strip().lower() for email in os.getenv("ADMIN_EMAILS", "").split(",") if email.strip()}
 ORGS_CONFIG_PATH = "system/organizations.json"
@@ -61,6 +66,16 @@ def _list_supabase_files(path: str) -> list[dict]:
         return supabase_storage.storage.from_(SUPABASE_BUCKET).list(path)
     except Exception:
         return []
+
+
+def _run_resident_payer_totals_rpc() -> None:
+    """Runs the Supabase aggregation (same logic as your grouped SQL on test_supabase)."""
+    if not supabase_storage or not SUPABASE_RESIDENT_TOTALS_RPC:
+        return
+    try:
+        supabase_storage.rpc(SUPABASE_RESIDENT_TOTALS_RPC, {}).execute()
+    except Exception as e:
+        logger.warning("Supabase RPC %s failed (calculate still succeeded): %s", SUPABASE_RESIDENT_TOTALS_RPC, e)
 
 
 def _current_org() -> str | None:
@@ -440,6 +455,7 @@ def calculate():
                 output_bytes,
                 "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
             )
+        _run_resident_payer_totals_rpc()
         output_buffer.seek(0)
         return send_file(
             output_buffer,

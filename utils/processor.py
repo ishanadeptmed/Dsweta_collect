@@ -74,12 +74,12 @@ def process_from_bytes(csv_bytes, care_bytes, payer_bytes):
     df['num_of_days'] = (cols_to_sum == 'A').sum(axis=1).astype(int)
 
     # Keep and Rename
-    df = df.filter(items=['Resident Name', 'Resident Number', 'Payer Name', 'Care Level', 'num_of_days'])
+    df = df.filter(items=['Resident Name', 'Resident Number', 'Payer Name', 'PDPM HIPPS', 'num_of_days'])
     df = df.rename(columns={
         'Resident Name': 'resident_name',
         'Resident Number': 'resident_number',
         'Payer Name': 'payer_name',
-        'Care Level': 'care_level'
+        'PDPM HIPPS': 'care_level'
     })
 
     # Filter Payers
@@ -113,5 +113,4 @@ def process_from_bytes(csv_bytes, care_bytes, payer_bytes):
     'base_cost': 'sum',
     'updated_cost': 'sum'
     })
-
-return df
+    return df
